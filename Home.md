@@ -5,4 +5,4 @@ GALAXY77 stands as a next-generation platform combining innovative gaming techno
 
 [GALAXY77](https://rusticroots-woodriver.com/rent-the-rally-room/)
 
-<img src="https://www.interweave.com/wp-content/uploads/buddypress/members/1218187/cover-image/69344cbbb66b1-bp-cover-image.jpg"alt=>
+![alt](https://all4webs.com/userpics/galaxy77---h4c3ksvld31k.jpg)
